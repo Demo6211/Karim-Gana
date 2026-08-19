@@ -1,0 +1,2890 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>دعوة خطوبة | كريم & جنى</title>
+
+<meta
+    name="description"
+    content="دعوة خطوبة كريم وجنى"
+>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link
+    href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+>
+
+<style>
+
+/* =========================================================
+   VARIABLES
+========================================================= */
+
+:root {
+
+    --pink: #c98291;
+    --pink-light: #e7b8c1;
+    --pink-soft: #f8e8eb;
+    --pink-dark: #a85f70;
+
+    --white: #ffffff;
+    --cream: #fffafb;
+    --cream-2: #fdf2f4;
+
+    --text: #3a292d;
+    --muted: #8b747a;
+
+    --line: rgba(201,130,145,.28);
+
+    --arabic: "Cairo", sans-serif;
+    --quran: "Amiri", serif;
+    --english: "Cormorant Garamond", serif;
+
+}
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+body {
+
+    margin: 0;
+
+    background: var(--cream);
+
+    color: var(--text);
+
+    font-family: var(--arabic);
+
+    overflow-x: hidden;
+
+    -webkit-font-smoothing: antialiased;
+
+}
+
+
+a,
+button {
+
+    font-family: inherit;
+
+}
+
+
+button {
+
+    border: 0;
+
+}
+
+
+/* =========================================================
+   PROGRESS
+========================================================= */
+
+.progress {
+
+    position: fixed;
+
+    top: 0;
+    right: 0;
+
+    width: 100%;
+
+    height: 2px;
+
+    z-index: 9999;
+
+}
+
+
+.progress-bar {
+
+    width: 0%;
+
+    height: 100%;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--pink-dark),
+            var(--pink-light),
+            var(--pink)
+        );
+
+}
+
+
+/* =========================================================
+   BACKGROUND
+========================================================= */
+
+.ambient {
+
+    position: fixed;
+
+    width: 400px;
+    height: 400px;
+
+    border-radius: 50%;
+
+    filter: blur(90px);
+
+    pointer-events: none;
+
+    z-index: -1;
+
+    opacity: .12;
+
+}
+
+
+.ambient.one {
+
+    top: -180px;
+
+    right: -150px;
+
+    background: var(--pink-light);
+
+}
+
+
+.ambient.two {
+
+    bottom: -180px;
+
+    left: -150px;
+
+    background: #e8c5cd;
+
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+
+    min-height: 100svh;
+
+    position: relative;
+
+    overflow: hidden;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    background:
+
+        radial-gradient(
+            circle at 50% 38%,
+            rgba(231,184,193,.34),
+            transparent 30%
+        ),
+
+        linear-gradient(
+            145deg,
+            #fffafb,
+            #f9e9ed
+        );
+
+}
+
+
+/* =========================================================
+   HERO FRAME
+========================================================= */
+
+.hero-frame {
+
+    position: absolute;
+
+    inset: 20px;
+
+    border:
+        1px solid rgba(168,95,112,.20);
+
+    pointer-events: none;
+
+}
+
+
+.hero-frame::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 10px;
+
+    border:
+        1px solid rgba(168,95,112,.09);
+
+}
+
+
+/* =========================================================
+   DECORATIVE CIRCLES
+========================================================= */
+
+.hero-circle {
+
+    position: absolute;
+
+    border-radius: 50%;
+
+    border:
+        1px solid rgba(201,130,145,.22);
+
+    pointer-events: none;
+
+}
+
+
+.hero-circle.one {
+
+    width: 580px;
+    height: 580px;
+
+    top: 50%;
+
+    left: 50%;
+
+    transform:
+        translate(-50%,-50%);
+
+}
+
+
+.hero-circle.two {
+
+    width: 420px;
+    height: 420px;
+
+    top: 50%;
+
+    left: 50%;
+
+    transform:
+        translate(-50%,-50%);
+
+}
+
+
+.hero-circle.three {
+
+    width: 280px;
+    height: 280px;
+
+    top: 50%;
+
+    left: 50%;
+
+    transform:
+        translate(-50%,-50%);
+
+}
+
+
+/* =========================================================
+   FLOWERS
+========================================================= */
+
+.flower {
+
+    position: absolute;
+
+    color: rgba(201,130,145,.45);
+
+    font-size: 45px;
+
+    pointer-events: none;
+
+}
+
+
+.flower.one {
+
+    top: 12%;
+
+    right: 8%;
+
+    transform: rotate(-20deg);
+
+}
+
+
+.flower.two {
+
+    top: 19%;
+
+    left: 9%;
+
+    transform: rotate(22deg);
+
+    font-size: 35px;
+
+}
+
+
+.flower.three {
+
+    bottom: 14%;
+
+    right: 11%;
+
+    transform: rotate(15deg);
+
+    font-size: 34px;
+
+}
+
+
+.flower.four {
+
+    bottom: 10%;
+
+    left: 9%;
+
+    transform: rotate(-25deg);
+
+    font-size: 42px;
+
+}
+
+
+/* =========================================================
+   PARTICLES
+========================================================= */
+
+.particles {
+
+    position: absolute;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+}
+
+
+.particle {
+
+    position: absolute;
+
+    width: 4px;
+    height: 4px;
+
+    border-radius: 50%;
+
+    background: var(--pink-light);
+
+    opacity: 0;
+
+    animation:
+        floatParticle linear infinite;
+
+}
+
+
+@keyframes floatParticle {
+
+    0% {
+
+        transform:
+            translateY(105vh)
+            translateX(0);
+
+        opacity: 0;
+
+    }
+
+    15% {
+
+        opacity: .45;
+
+    }
+
+    80% {
+
+        opacity: .25;
+
+    }
+
+    100% {
+
+        transform:
+            translateY(-10vh)
+            translateX(var(--drift));
+
+        opacity: 0;
+
+    }
+
+}
+
+
+/* =========================================================
+   HERO CONTENT
+========================================================= */
+
+.hero-content {
+
+    width: min(900px, 92%);
+
+    position: relative;
+
+    z-index: 5;
+
+    padding: 50px 20px;
+
+}
+
+
+/* =========================================================
+   SMALL LABEL
+========================================================= */
+
+.small-label {
+
+    font-family: var(--english);
+
+    letter-spacing: 6px;
+
+    font-size: 15px;
+
+    color: var(--pink-dark);
+
+    opacity: 0;
+
+    animation:
+        fadeUp 1s .2s ease forwards;
+
+}
+
+
+/* =========================================================
+   RING
+========================================================= */
+
+.ring {
+
+    width: 72px;
+    height: 72px;
+
+    margin: 20px auto;
+
+    border-radius: 50%;
+
+    border:
+        1px solid var(--pink);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: var(--pink-dark);
+
+    font-size: 27px;
+
+    position: relative;
+
+    opacity: 0;
+
+    animation:
+        ringAppear 1s .45s ease forwards;
+
+}
+
+
+.ring::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 7px;
+
+    border-radius: 50%;
+
+    border:
+        1px solid rgba(201,130,145,.35);
+
+}
+
+
+@keyframes ringAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform: scale(.65);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: scale(1);
+
+    }
+
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.hero-title {
+
+    font-family: var(--quran);
+
+    font-size:
+        clamp(28px, 5vw, 42px);
+
+    font-weight: 400;
+
+    color: var(--text);
+
+    opacity: 0;
+
+    animation:
+        fadeUp 1s .7s ease forwards;
+
+}
+
+
+/* =========================================================
+   NAMES
+========================================================= */
+
+.names {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    margin-top: 12px;
+
+}
+
+
+.name {
+
+    font-size:
+        clamp(54px, 11vw, 100px);
+
+    line-height: 1.2;
+
+    font-weight: 500;
+
+    color: var(--text);
+
+    opacity: 0;
+
+}
+
+
+.name.karim {
+
+    animation:
+        nameRight 1.1s .95s cubic-bezier(.2,.8,.2,1) forwards;
+
+}
+
+
+.name.gana {
+
+    color: var(--pink-dark);
+
+    animation:
+        nameLeft 1.1s .95s cubic-bezier(.2,.8,.2,1) forwards;
+
+}
+
+
+@keyframes nameRight {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateX(60px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateX(0);
+
+    }
+
+}
+
+
+@keyframes nameLeft {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateX(-60px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateX(0);
+
+    }
+
+}
+
+
+.amp {
+
+    font-family: var(--english);
+
+    color: var(--pink);
+
+    font-size:
+        clamp(32px, 6vw, 52px);
+
+    font-style: italic;
+
+    opacity: 0;
+
+    animation:
+        fadeUp 1s 1.25s ease forwards;
+
+}
+
+
+/* =========================================================
+   HERO MESSAGE
+========================================================= */
+
+.hero-message {
+
+    max-width: 600px;
+
+    margin: 20px auto 0;
+
+    color: var(--muted);
+
+    font-size: 14px;
+
+    line-height: 2.3;
+
+    opacity: 0;
+
+    animation:
+        fadeUp 1s 1.5s ease forwards;
+
+}
+
+
+/* =========================================================
+   SCROLL
+========================================================= */
+
+.scroll {
+
+    margin-top: 35px;
+
+    font-family: var(--english);
+
+    font-size: 11px;
+
+    letter-spacing: 4px;
+
+    color: var(--pink-dark);
+
+    opacity: 0;
+
+    animation:
+        fadeUp 1s 1.8s ease forwards;
+
+}
+
+
+.scroll-line {
+
+    width: 1px;
+
+    height: 35px;
+
+    background: var(--pink-light);
+
+    margin: 9px auto 0;
+
+    animation:
+        scrollLine 1.8s ease-in-out infinite;
+
+}
+
+
+@keyframes scrollLine {
+
+    0% {
+
+        opacity: .2;
+
+        transform:
+            scaleY(.4);
+
+        transform-origin: top;
+
+    }
+
+    50% {
+
+        opacity: 1;
+
+        transform:
+            scaleY(1);
+
+    }
+
+    100% {
+
+        opacity: .2;
+
+        transform:
+            scaleY(.4);
+
+        transform-origin: bottom;
+
+    }
+
+}
+
+
+/* =========================================================
+   GENERAL
+========================================================= */
+
+.section {
+
+    padding:
+        clamp(75px, 10vw, 110px)
+        0;
+
+}
+
+
+.container {
+
+    width: min(1050px, 90%);
+
+    margin: auto;
+
+}
+
+
+.section-head {
+
+    text-align: center;
+
+}
+
+
+.label {
+
+    font-family: var(--english);
+
+    letter-spacing: 4px;
+
+    font-size: 13px;
+
+    color: var(--pink-dark);
+
+}
+
+
+.title {
+
+    margin-top: 5px;
+
+    font-size:
+        clamp(27px, 5vw, 40px);
+
+    font-weight: 500;
+
+    color: var(--text);
+
+}
+
+
+/* =========================================================
+   DIVIDER
+========================================================= */
+
+.divider {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    margin: 22px auto;
+
+}
+
+
+.divider-line {
+
+    width:
+        clamp(50px, 12vw, 110px);
+
+    height: 1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            var(--pink)
+        );
+
+}
+
+
+.divider-line.reverse {
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--pink),
+            transparent
+        );
+
+}
+
+
+.divider-dot {
+
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: var(--pink);
+
+}
+
+
+/* =========================================================
+   INTRO
+========================================================= */
+
+.intro {
+
+    background: white;
+
+    text-align: center;
+
+}
+
+
+.intro-text {
+
+    max-width: 700px;
+
+    margin: 25px auto 0;
+
+    font-family: var(--quran);
+
+    font-size:
+        clamp(19px, 3.5vw, 26px);
+
+    line-height: 2;
+
+    color: var(--muted);
+
+}
+
+
+/* =========================================================
+   COUNTDOWN
+========================================================= */
+
+.countdown-section {
+
+    background:
+        linear-gradient(
+            145deg,
+            #fff5f7,
+            #f8e6ea
+        );
+
+}
+
+
+.countdown-sub {
+
+    text-align: center;
+
+    margin-top: 8px;
+
+    color: var(--muted);
+
+    font-size: 13px;
+
+}
+
+
+.countdown {
+
+    max-width: 900px;
+
+    margin: 45px auto 0;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4,1fr);
+
+    border-top:
+        1px solid var(--line);
+
+    border-bottom:
+        1px solid var(--line);
+
+}
+
+
+.count-box {
+
+    padding: 32px 10px;
+
+    text-align: center;
+
+    position: relative;
+
+}
+
+
+.count-box:not(:last-child)::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: 25%;
+
+    right: 0;
+
+    width: 1px;
+
+    height: 50%;
+
+    background: var(--line);
+
+}
+
+
+.number {
+
+    font-family: var(--english);
+
+    font-size:
+        clamp(48px, 8vw, 76px);
+
+    line-height: 1;
+
+    color: var(--pink-dark);
+
+}
+
+
+.number.tick {
+
+    transform:
+        translateY(-3px);
+
+}
+
+
+.unit {
+
+    margin-top: 10px;
+
+    font-size: 11px;
+
+    color: var(--muted);
+
+}
+
+
+/* =========================================================
+   DETAILS
+========================================================= */
+
+.details {
+
+    background: white;
+
+}
+
+
+.details-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap: 20px;
+
+    margin-top: 50px;
+
+}
+
+
+.detail-card {
+
+    text-align: center;
+
+    background: var(--cream);
+
+    border:
+        1px solid rgba(201,130,145,.16);
+
+    padding: 40px 20px;
+
+    transition:
+        transform .45s ease,
+        box-shadow .45s ease;
+
+}
+
+
+.detail-card:hover {
+
+    transform:
+        translateY(-7px);
+
+    box-shadow:
+        0 20px 55px rgba(90,40,50,.08);
+
+}
+
+
+.detail-icon {
+
+    width: 58px;
+    height: 58px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 50%;
+
+    border:
+        1px solid var(--line);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: var(--pink-dark);
+
+    font-size: 22px;
+
+}
+
+
+.detail-label {
+
+    font-family: var(--english);
+
+    letter-spacing: 3px;
+
+    color: var(--pink-dark);
+
+    font-size: 12px;
+
+}
+
+
+.detail-value {
+
+    margin-top: 7px;
+
+    font-size: 22px;
+
+    color: var(--text);
+
+    font-weight: 500;
+
+}
+
+
+.detail-sub {
+
+    margin-top: 5px;
+
+    font-size: 12px;
+
+    color: var(--muted);
+
+}
+
+
+/* =========================================================
+   VENUE
+========================================================= */
+
+.venue {
+
+    background:
+        linear-gradient(
+            145deg,
+            #4c3038,
+            #321f25
+        );
+
+    color: white;
+
+    text-align: center;
+
+}
+
+
+.venue .title {
+
+    color: white;
+
+}
+
+
+.venue .label {
+
+    color: var(--pink-light);
+
+}
+
+
+.venue-name {
+
+    margin-top: 28px;
+
+    font-size:
+        clamp(28px, 6vw, 46px);
+
+    color: #f5d8de;
+
+}
+
+
+.venue-address {
+
+    max-width: 650px;
+
+    margin: 10px auto 28px;
+
+    color: rgba(255,255,255,.6);
+
+    font-size: 13px;
+
+    line-height: 2;
+
+}
+
+
+.buttons {
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+}
+
+
+.action-button {
+
+    min-width: 200px;
+
+    padding: 14px 24px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    cursor: pointer;
+
+    text-decoration: none;
+
+    color: #f5d8de;
+
+    background: transparent;
+
+    border:
+        1px solid rgba(231,184,193,.65);
+
+    transition:
+        background .35s ease,
+        color .35s ease,
+        transform .35s ease;
+
+}
+
+
+.action-button:hover {
+
+    background: var(--pink-light);
+
+    color: #321f25;
+
+    transform:
+        translateY(-4px);
+
+}
+
+
+/* =========================================================
+   MESSAGE
+========================================================= */
+
+.message {
+
+    background: var(--cream);
+
+    text-align: center;
+
+}
+
+
+.message-box {
+
+    max-width: 760px;
+
+    margin: 45px auto 0;
+
+    padding:
+        clamp(35px, 6vw, 60px)
+        25px;
+
+    background: white;
+
+    border:
+        1px solid var(--line);
+
+    position: relative;
+
+}
+
+
+.message-box::before,
+.message-box::after {
+
+    content: "♡";
+
+    position: absolute;
+
+    color: var(--pink-light);
+
+    font-size: 28px;
+
+}
+
+
+.message-box::before {
+
+    top: 15px;
+
+    right: 20px;
+
+}
+
+
+.message-box::after {
+
+    bottom: 15px;
+
+    left: 20px;
+
+}
+
+
+.message-box p {
+
+    font-family: var(--quran);
+
+    font-size:
+        clamp(21px, 4vw, 29px);
+
+    line-height: 2;
+
+    color: var(--text);
+
+}
+
+
+/* =========================================================
+   FINAL
+========================================================= */
+
+.final {
+
+    padding: 90px 0;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            145deg,
+            #fff5f7,
+            #f4dfe4
+        );
+
+}
+
+
+.final-small {
+
+    font-family: var(--english);
+
+    letter-spacing: 5px;
+
+    color: var(--pink-dark);
+
+    font-size: 13px;
+
+}
+
+
+.final-title {
+
+    margin-top: 10px;
+
+    font-family: var(--quran);
+
+    font-size:
+        clamp(28px, 5vw, 40px);
+
+}
+
+
+.final-names {
+
+    margin-top: 10px;
+
+    font-size:
+        clamp(38px, 8vw, 62px);
+
+    color: var(--pink-dark);
+
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+
+    background: #2b1c21;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 45px 20px;
+
+}
+
+
+.footer-names {
+
+    font-size: 26px;
+
+    color: var(--pink-light);
+
+}
+
+
+.footer-line {
+
+    width: 45px;
+
+    height: 1px;
+
+    margin: 14px auto;
+
+    background: var(--pink);
+
+}
+
+
+.footer-text {
+
+    font-family: var(--english);
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    color: rgba(255,255,255,.35);
+
+}
+
+
+/* =========================================================
+   REVEAL
+========================================================= */
+
+.reveal {
+
+    opacity: 0;
+
+    transform:
+        translateY(30px);
+
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+
+}
+
+
+.reveal.show {
+
+    opacity: 1;
+
+    transform:
+        translateY(0);
+
+}
+
+
+/* =========================================================
+   FADE
+========================================================= */
+
+@keyframes fadeUp {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(22px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:700px) {
+
+    .hero-frame {
+
+        inset: 13px;
+
+    }
+
+
+    .hero-circle.one {
+
+        width: 500px;
+        height: 500px;
+
+    }
+
+
+    .hero-circle.two {
+
+        width: 360px;
+        height: 360px;
+
+    }
+
+
+    .hero-circle.three {
+
+        width: 230px;
+        height: 230px;
+
+    }
+
+
+    .name {
+
+        font-size: 52px;
+
+    }
+
+
+    .names {
+
+        gap: 10px;
+
+    }
+
+
+    .amp {
+
+        font-size: 28px;
+
+    }
+
+
+    .hero-message {
+
+        font-size: 12px;
+
+        padding: 0 10px;
+
+    }
+
+
+    .countdown {
+
+        grid-template-columns:
+            repeat(2,1fr);
+
+        border: none;
+
+        gap: 10px;
+
+    }
+
+
+    .count-box {
+
+        border:
+            1px solid var(--line);
+
+    }
+
+
+    .count-box::after {
+
+        display: none;
+
+    }
+
+
+    .number {
+
+        font-size: 45px;
+
+    }
+
+
+    .details-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .buttons {
+
+        flex-direction: column;
+
+        align-items: center;
+
+    }
+
+
+    .action-button {
+
+        width: min(100%, 300px);
+
+    }
+
+}
+
+
+@media(max-width:390px) {
+
+    .name {
+
+        font-size: 43px;
+
+    }
+
+
+    .amp {
+
+        font-size: 24px;
+
+    }
+
+
+    .small-label {
+
+        font-size: 12px;
+
+        letter-spacing: 4px;
+
+    }
+
+}
+
+
+@media(prefers-reduced-motion: reduce) {
+
+    html {
+
+        scroll-behavior: auto;
+
+    }
+
+
+    *,
+    *::before,
+    *::after {
+
+        animation-duration: .01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        transition-duration: .01ms !important;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="progress">
+
+    <div
+        class="progress-bar"
+        id="progressBar">
+    </div>
+
+</div>
+
+
+<div class="ambient one"></div>
+<div class="ambient two"></div>
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<section class="hero">
+
+
+    <div
+        class="particles"
+        id="particles">
+    </div>
+
+
+    <div class="hero-frame"></div>
+
+
+    <div class="hero-circle one"></div>
+    <div class="hero-circle two"></div>
+    <div class="hero-circle three"></div>
+
+
+    <div class="flower one">❀</div>
+    <div class="flower two">♡</div>
+    <div class="flower three">❀</div>
+    <div class="flower four">♡</div>
+
+
+    <div class="hero-content">
+
+
+        <div class="small-label">
+
+            ENGAGEMENT INVITATION
+
+        </div>
+
+
+        <div class="ring">
+
+            ♡
+
+        </div>
+
+
+        <h1 class="hero-title">
+
+            بكل الحب ندعوكم لمشاركتنا فرحتنا
+
+        </h1>
+
+
+        <div class="divider">
+
+            <span class="divider-line"></span>
+
+            <span class="divider-dot"></span>
+
+            <span class="divider-line reverse"></span>
+
+        </div>
+
+
+        <div class="names">
+
+            <div class="name karim">
+
+                كريم
+
+            </div>
+
+
+            <div class="amp">
+
+                &
+
+            </div>
+
+
+            <div class="name gana">
+
+                جنى
+
+            </div>
+
+        </div>
+
+
+        <p class="hero-message">
+
+            يسعدنا أن نشارككم بداية فصل جديد من حياتنا
+            ونتمنى أن تكونوا معنا في هذه المناسبة
+            التي تحمل لنا الكثير من الحب والفرح.
+
+        </p>
+
+
+        <div class="scroll">
+
+            DISCOVER
+
+            <div class="scroll-line"></div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     INTRO
+========================================================= -->
+
+<section class="section intro">
+
+
+    <div class="container reveal">
+
+
+        <div class="section-head">
+
+
+            <div class="label">
+
+                OUR STORY
+
+            </div>
+
+
+            <h2 class="title">
+
+                بداية حكاية جديدة
+
+            </h2>
+
+
+            <div class="divider">
+
+                <span class="divider-line"></span>
+
+                <span class="divider-dot"></span>
+
+                <span class="divider-line reverse"></span>
+
+            </div>
+
+
+        </div>
+
+
+        <p class="intro-text">
+
+            يوم يجمع العائلة والأصدقاء
+            لنحتفل معًا ببداية أجمل حكاياتنا.
+            وجودكم معنا يجعل فرحتنا تكتمل.
+
+        </p>
+
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     COUNTDOWN
+========================================================= -->
+
+<section class="section countdown-section">
+
+
+    <div class="container">
+
+
+        <div class="section-head reveal">
+
+
+            <div class="label">
+
+                COUNTDOWN
+
+            </div>
+
+
+            <h2 class="title">
+
+                باقي على يوم الخطوبة
+
+            </h2>
+
+
+            <p class="countdown-sub">
+
+                ننتظركم بكل حب
+
+            </p>
+
+
+        </div>
+
+
+        <div class="countdown reveal">
+
+
+            <div class="count-box">
+
+                <div
+                    class="number"
+                    id="days">
+
+                    00
+
+                </div>
+
+                <div class="unit">
+
+                    يوم
+
+                </div>
+
+            </div>
+
+
+            <div class="count-box">
+
+                <div
+                    class="number"
+                    id="hours">
+
+                    00
+
+                </div>
+
+                <div class="unit">
+
+                    ساعة
+
+                </div>
+
+            </div>
+
+
+            <div class="count-box">
+
+                <div
+                    class="number"
+                    id="minutes">
+
+                    00
+
+                </div>
+
+                <div class="unit">
+
+                    دقيقة
+
+                </div>
+
+            </div>
+
+
+            <div class="count-box">
+
+                <div
+                    class="number"
+                    id="seconds">
+
+                    00
+
+                </div>
+
+                <div class="unit">
+
+                    ثانية
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     EVENT DETAILS
+========================================================= -->
+
+<section class="section details">
+
+
+    <div class="container">
+
+
+        <div class="section-head reveal">
+
+
+            <div class="label">
+
+                THE EVENT
+
+            </div>
+
+
+            <h2 class="title">
+
+                تفاصيل المناسبة
+
+            </h2>
+
+
+        </div>
+
+
+        <div class="details-grid">
+
+
+            <div class="detail-card reveal">
+
+
+                <div class="detail-icon">
+
+                    ♡
+
+                </div>
+
+
+                <div class="detail-label">
+
+                    DATE
+
+                </div>
+
+
+                <div
+                    class="detail-value"
+                    id="dateText">
+
+                    جاري التحميل...
+
+                </div>
+
+
+            </div>
+
+
+            <div class="detail-card reveal">
+
+
+                <div class="detail-icon">
+
+                    ◷
+
+                </div>
+
+
+                <div class="detail-label">
+
+                    TIME
+
+                </div>
+
+
+                <div class="detail-value">
+
+                    08:00 مساءً
+
+                </div>
+
+
+                <div class="detail-sub">
+
+                    استقبال الضيوف يبدأ 07:30 مساءً
+
+                </div>
+
+
+            </div>
+
+
+            <div class="detail-card reveal">
+
+
+                <div class="detail-icon">
+
+                    ⌖
+
+                </div>
+
+
+                <div class="detail-label">
+
+                    VENUE
+
+                </div>
+
+
+                <div class="detail-value">
+
+                    قاعة الفيروز الملكية
+
+                </div>
+
+
+                <div class="detail-sub">
+
+                    التجمع الخامس
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     VENUE
+========================================================= -->
+
+<section class="section venue">
+
+
+    <div class="container reveal">
+
+
+        <div class="section-head">
+
+
+            <div class="label">
+
+                LOCATION
+
+            </div>
+
+
+            <h2 class="title">
+
+                مكان الاحتفال
+
+            </h2>
+
+
+            <div class="divider">
+
+                <span class="divider-line"></span>
+
+                <span class="divider-dot"></span>
+
+                <span class="divider-line reverse"></span>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="venue-name">
+
+            قاعة الفيروز الملكية
+
+        </div>
+
+
+        <p class="venue-address">
+
+            القاهرة - التجمع الخامس - شارع الياسمين
+
+        </p>
+
+
+        <div class="buttons">
+
+
+            <a
+                class="action-button"
+                href="https://www.google.com/maps/search/?api=1&query=قاعة+الفيروز+الملكية+القاهرة+التجمع+الخامس+شارع+الياسمين"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                ⌖
+
+                فتح الموقع
+
+            </a>
+
+
+            <button
+                class="action-button"
+                id="calendarButton"
+                type="button">
+
+                ◷
+
+                إضافة إلى التقويم
+
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     MESSAGE
+========================================================= -->
+
+<section class="section message">
+
+
+    <div class="container reveal">
+
+
+        <div class="section-head">
+
+
+            <div class="label">
+
+                A SPECIAL MESSAGE
+
+            </div>
+
+
+            <h2 class="title">
+
+                فرحتنا بوجودكم
+
+            </h2>
+
+
+        </div>
+
+
+        <div class="message-box">
+
+
+            <p>
+
+                حضوركم معنا هو أجمل ما يمكن
+                أن يجعل هذا اليوم ذكرى لا تنسى.
+
+            </p>
+
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FINAL
+========================================================= -->
+
+<section class="final">
+
+
+    <div class="container reveal">
+
+
+        <div class="final-small">
+
+            WITH LOVE
+
+        </div>
+
+
+        <div class="final-title">
+
+            ننتظركم لنحتفل معًا
+
+        </div>
+
+
+        <div class="final-names">
+
+            كريم & جنى
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer>
+
+
+    <div class="footer-names">
+
+        كريم & جنى
+
+    </div>
+
+
+    <div class="footer-line"></div>
+
+
+    <div class="footer-text">
+
+        A NEW CHAPTER BEGINS
+
+    </div>
+
+
+</footer>
+
+
+<script>
+
+/* =========================================================
+   CONFIGURATION
+========================================================= */
+
+/*
+   نفس القاعة المستخدمة في باقي الدعوات
+
+   موعد مختلف عن الدعوات الأخرى
+
+   10 أكتوبر 2026
+   الساعة 08:00 مساءً
+*/
+
+const EVENT_DATE =
+    "2026-10-10T20:00:00+03:00"
+
+
+const EVENT_TITLE =
+    "خطوبة كريم وجنى"
+
+
+const EVENT_LOCATION =
+    "قاعة الفيروز الملكية، القاهرة - التجمع الخامس - شارع الياسمين"
+
+
+/* =========================================================
+   DATE
+========================================================= */
+
+const eventDate =
+    new Date(EVENT_DATE)
+
+
+const dateText =
+    document.getElementById(
+        "dateText"
+    )
+
+
+dateText.textContent =
+    eventDate.toLocaleDateString(
+        "ar-EG",
+        {
+            weekday: "long",
+            day: "numeric",
+            month: "long",
+            year: "numeric"
+        }
+    )
+
+
+/* =========================================================
+   COUNTDOWN
+========================================================= */
+
+const daysElement =
+    document.getElementById("days")
+
+
+const hoursElement =
+    document.getElementById("hours")
+
+
+const minutesElement =
+    document.getElementById("minutes")
+
+
+const secondsElement =
+    document.getElementById("seconds")
+
+
+function pad(number) {
+
+    return String(number)
+        .padStart(2, "0")
+
+}
+
+
+function updateNumber(
+    element,
+    value
+) {
+
+    const formatted =
+        pad(value)
+
+
+    if (
+        element.textContent !==
+        formatted
+    ) {
+
+        element.textContent =
+            formatted
+
+        element.classList.remove(
+            "tick"
+        )
+
+        void element.offsetWidth
+
+        element.classList.add(
+            "tick"
+        )
+
+        setTimeout(
+            () => {
+
+                element.classList.remove(
+                    "tick"
+                )
+
+            },
+            250
+        )
+
+    }
+
+}
+
+
+function updateCountdown() {
+
+    const now =
+        new Date()
+
+
+    const difference =
+        eventDate.getTime() -
+        now.getTime()
+
+
+    if (
+        difference <= 0
+    ) {
+
+        updateNumber(
+            daysElement,
+            0
+        )
+
+        updateNumber(
+            hoursElement,
+            0
+        )
+
+        updateNumber(
+            minutesElement,
+            0
+        )
+
+        updateNumber(
+            secondsElement,
+            0
+        )
+
+        return
+
+    }
+
+
+    const totalSeconds =
+        Math.floor(
+            difference / 1000
+        )
+
+
+    const days =
+        Math.floor(
+            totalSeconds / 86400
+        )
+
+
+    const hours =
+        Math.floor(
+            (totalSeconds % 86400) / 3600
+        )
+
+
+    const minutes =
+        Math.floor(
+            (totalSeconds % 3600) / 60
+        )
+
+
+    const seconds =
+        totalSeconds % 60
+
+
+    updateNumber(
+        daysElement,
+        days
+    )
+
+
+    updateNumber(
+        hoursElement,
+        hours
+    )
+
+
+    updateNumber(
+        minutesElement,
+        minutes
+    )
+
+
+    updateNumber(
+        secondsElement,
+        seconds
+    )
+
+}
+
+
+updateCountdown()
+
+
+setInterval(
+    updateCountdown,
+    1000
+)
+
+
+/* =========================================================
+   PARTICLES
+========================================================= */
+
+const particles =
+    document.getElementById(
+        "particles"
+    )
+
+
+const particleCount =
+    window.innerWidth <= 600
+        ? 20
+        : 35
+
+
+for (
+    let i = 0;
+    i < particleCount;
+    i++
+) {
+
+    const particle =
+        document.createElement(
+            "span"
+        )
+
+
+    particle.className =
+        "particle"
+
+
+    particle.style.left =
+        Math.random() * 100 + "%"
+
+
+    particle.style.animationDuration =
+        Math.random() * 12 + 12 + "s"
+
+
+    particle.style.animationDelay =
+        Math.random() * -20 + "s"
+
+
+    particle.style.setProperty(
+        "--drift",
+        Math.random() * 120 - 60 + "px"
+    )
+
+
+    particles.appendChild(
+        particle
+    )
+
+}
+
+
+/* =========================================================
+   REVEAL
+========================================================= */
+
+const revealElements =
+    document.querySelectorAll(
+        ".reveal"
+    )
+
+
+const observer =
+    new IntersectionObserver(
+        entries => {
+
+            entries.forEach(
+                entry => {
+
+                    if (
+                        entry.isIntersecting
+                    ) {
+
+                        entry.target
+                            .classList
+                            .add("show")
+
+                        observer.unobserve(
+                            entry.target
+                        )
+
+                    }
+
+                }
+            )
+
+        },
+        {
+            threshold: .12
+        }
+    )
+
+
+revealElements.forEach(
+    element => {
+
+        observer.observe(
+            element
+        )
+
+    }
+)
+
+
+/* =========================================================
+   PROGRESS
+========================================================= */
+
+const progressBar =
+    document.getElementById(
+        "progressBar"
+    )
+
+
+function updateProgress() {
+
+    const scrollTop =
+        window.scrollY
+
+
+    const maxScroll =
+        document.documentElement
+            .scrollHeight -
+        window.innerHeight
+
+
+    if (
+        maxScroll <= 0
+    ) {
+
+        progressBar.style.width =
+            "0%"
+
+        return
+
+    }
+
+
+    const percentage =
+        (
+            scrollTop /
+            maxScroll
+        ) * 100
+
+
+    progressBar.style.width =
+        Math.min(
+            100,
+            Math.max(
+                0,
+                percentage
+            )
+        ) + "%"
+
+}
+
+
+window.addEventListener(
+    "scroll",
+    updateProgress,
+    {
+        passive: true
+    }
+)
+
+
+updateProgress()
+
+
+/* =========================================================
+   GOOGLE CALENDAR
+========================================================= */
+
+const calendarButton =
+    document.getElementById(
+        "calendarButton"
+    )
+
+
+calendarButton.addEventListener(
+    "click",
+    () => {
+
+        const start =
+            new Date(EVENT_DATE)
+
+
+        const end =
+            new Date(
+                start.getTime() +
+                2 * 60 * 60 * 1000
+            )
+
+
+        function calendarFormat(
+            date
+        ) {
+
+            return date
+                .toISOString()
+                .replace(
+                    /[-:]/g,
+                    ""
+                )
+                .replace(
+                    /\.\d{3}/,
+                    ""
+                )
+
+        }
+
+
+        const startDate =
+            calendarFormat(
+                start
+            )
+
+
+        const endDate =
+            calendarFormat(
+                end
+            )
+
+
+        const url =
+            "https://calendar.google.com/calendar/render" +
+            "?action=TEMPLATE" +
+            "&text=" +
+            encodeURIComponent(
+                EVENT_TITLE
+            ) +
+            "&dates=" +
+            startDate +
+            "/" +
+            endDate +
+            "&details=" +
+            encodeURIComponent(
+                "دعوة خطوبة كريم وجنى"
+            ) +
+            "&location=" +
+            encodeURIComponent(
+                EVENT_LOCATION
+            )
+
+
+        window.open(
+            url,
+            "_blank",
+            "noopener,noreferrer"
+        )
+
+    }
+)
+
+
+/* =========================================================
+   PAGE VISIBILITY
+========================================================= */
+
+document.addEventListener(
+    "visibilitychange",
+    () => {
+
+        if (
+            !document.hidden
+        ) {
+
+            updateCountdown()
+
+            updateProgress()
+
+        }
+
+    }
+)
+
+</script>
+
+
+</body>
+
+</html>
